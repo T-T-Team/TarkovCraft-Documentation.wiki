@@ -12,7 +12,7 @@ Here you can find full overview of custom defined tags which can be used by data
   - `medsystem:is_generic`
   - `medsystem:movement_restricted`
 
-## Status effects - `data/<namespace>/tags/medsystem/status_effect/`
+## Status effects - `data/medsystem/tags/medsystem/status_effect/`
 ### medsystem:disabled
 ```json
 {
@@ -72,7 +72,7 @@ Having any bleed effects active prevent blood regeneration
 ```
 Used for status effect exclusion on stomach/body/head limbs for players (only in default health container, could be changed to any other tag)
 
-## Damage types - `data/<namespace>/tags/damage_type/`
+## Damage types - `data/medsystem/tags/damage_type/`
 ### `medsystem:bleed_causing`
 ```json
 {
