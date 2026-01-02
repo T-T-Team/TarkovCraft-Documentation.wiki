@@ -1,3 +1,3 @@
 - [Home](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki)
 - **Core**
-  - [Add item weight](none)
+  - [Add item weight](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Add-item-weight)
