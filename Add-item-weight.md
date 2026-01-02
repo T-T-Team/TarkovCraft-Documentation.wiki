@@ -1,6 +1,8 @@
-## Prerequisities
-- [TarkovCraft: Core](https://www.curseforge.com/minecraft/mc-mods/tarkovcraft-core) - weights are part of core module
-- [KubeJS](https://www.curseforge.com/minecraft/mc-mods/kubejs) - for modification of default item components
+### Prerequisities/Dependencies
+| Mod               | Download                                                              | Note                                |
+|-------------------|-----------------------------------------------------------------------|-------------------------------------|
+| TarkovCraft: Core | [link](https://www.curseforge.com/minecraft/mc-mods/tarkovcraft-core) | For weight subsystem                |
+| KubeJS            | [link](https://www.curseforge.com/minecraft/mc-mods/kubejs)           | For modification of item components |
 
 # KubeJS setup
 First install [KubeJS mod](https://www.curseforge.com/minecraft/mc-mods/kubejs) and launch Minecraft - this is needed so that KubeJS directories are generated in your game directory.
