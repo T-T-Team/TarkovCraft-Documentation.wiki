@@ -1,6 +1,6 @@
 Here you can find full overview of custom defined tags which can be used by datapack/modpack/mod devs to accomplish specific functionalities.
 
-# Medical system
+# Registries and their tags
 - [medsystem:status_effect](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Common-tags#status-effects---datanamespacetagsmedsystemstatus_effect)
   - `medsystem:disabled`
   - `medsystem:movement_restricting`
