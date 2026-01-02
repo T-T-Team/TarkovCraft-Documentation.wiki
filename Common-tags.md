@@ -1,14 +1,14 @@
 Here you can find full overview of custom defined tags which can be used by datapack/modpack/mod devs to accomplish specific functionalities.
 
 # Medical system
-- medsystem:status_effect
+- [medsystem:status_effect](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Common-tags#status-effects---datanamespacetagsmedsystemstatus_effect)
   - `medsystem:disabled`
   - `medsystem:movement_restricting`
   - `medsystem:is_pain_causing`
   - `medsystem:is_pain_relief`
   - `medsystem:is_bleed`
   - `medsystem:is_fracture`
-- minecraft:damage_type
+- [minecraft:damage_type](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Common-tags#damage-types---datanamespacetagsdamage_type)
   - `medsystem:is_generic`
   - `medsystem:movement_restricted`
 
