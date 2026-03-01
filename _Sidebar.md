@@ -6,5 +6,5 @@
 - Skills
 
 # Medical system
-- Adding modular hitboxes to new entity
+- [Adding modular hitboxes to new entity](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Modular-entity-limbs)
 - Adding status effect events
