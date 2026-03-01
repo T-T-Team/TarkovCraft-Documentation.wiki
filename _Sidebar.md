@@ -6,5 +6,5 @@
 - Skills
 
 # Medical system
-- Define entity limbs
-- Damage effects
+- Adding modular hitboxes to new entity
+- Adding status effect events
