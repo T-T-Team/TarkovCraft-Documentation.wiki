@@ -11,3 +11,6 @@
 
 # Shared enums
 - Enum overview
+
+# For developers
+- Events
