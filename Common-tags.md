@@ -14,6 +14,7 @@ Here you can find full overview of custom defined tags which can be used by data
   - `medsystem:is_generic`
   - `medsystem:movement_restricted`
 - [minecraft:entity_type](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Common-tags#entity-types---datamedsystemtagsentity_type)
+  - `medsystem:no_limb_hit_approximation`
 
 ## Status effects - `data/medsystem/tags/medsystem/status_effect/`
 ### medsystem:disabled
@@ -139,7 +140,7 @@ Forces usage of generic damage calculator where incoming damage is split evenly 
 Used to correctly target movement restricted limbs when taking damage from movement with fractures for example
 
 ## Entity Types - `data/medsystem/tags/entity_type/`
-### medsystem:no_limb_hit_approximation
+### `medsystem:no_limb_hit_approximation`
 ```json
 {
   "values": [
