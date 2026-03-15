@@ -23,5 +23,7 @@ Since you can be injured in several ways, there are several healing items which 
 - Surgery kits - For recovering disabled limbs - emergency surgery kit
 - Blood transfusion kits - For blood manipulation, tied to Entity blood system - blood bag for example
 
+You can also heal other players/entities - pick the healing item, come close to the player and right click on them. It will show you menu with their limb overview, so select any healable limb and hold right click while staying in their close proximity. This way you can also heal downed players who are bleeding for example to prevent them from bleeding out.
+
 ## Saving others
 When enabled, players become downed instead of dying giving you some extra time to save them. You can save the player by healing them via First aid kit. In case you have no friends nearby you can simply press X while downed to skip the waiting period.
