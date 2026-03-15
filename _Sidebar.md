@@ -1,5 +1,4 @@
 - [Home](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki)
-- [Common tags](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Common-tags)
 
 # Core
 - Weight system
@@ -18,5 +17,6 @@
   - Adding status effect events
 
 # Additional addon/modpack development resources
+- [Tags](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Common-tags)
 - Enum overview
 - Events
