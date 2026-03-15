@@ -19,6 +19,7 @@ Weight effects kick in after carrying more items than is your weight limit (by d
 - Safe fall distance - you will be hurt when falling for example from just 2 block height instead of 5
 - Step height - when being massively overweight, you won't be able to jump on a single block for example
 
-To see your total weight, open the Character menu using the `O` key
+To see your total weight, open the Character menu using the `O` key. You can also check your actual weight limit attribute when you have command permissions - use command:
+`/tarkovcraft attribute tarkovcraft_core:weight_limit @s`
 ![total_weight](https://github.com/T-T-Team/TarkovCraft-Documentation/blob/main/images/core/total_weight.png?raw=true)
 
