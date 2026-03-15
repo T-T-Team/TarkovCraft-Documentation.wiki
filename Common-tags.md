@@ -9,8 +9,11 @@ Here you can find full overview of custom defined tags which can be used by data
   - `medsystem:is_bleed`
   - `medsystem:is_fracture`
 - [minecraft:damage_type](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Common-tags#damage-types---datamedsystemtagsdamage_type)
+  - `medsystem:bleed_causing`
+  - `medsystem:fracture_causing`
   - `medsystem:is_generic`
   - `medsystem:movement_restricted`
+- [minecraft:entity_type](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Common-tags#entity-types---datamedsystemtagsentity_type)
 
 ## Status effects - `data/medsystem/tags/medsystem/status_effect/`
 ### medsystem:disabled
@@ -36,7 +39,8 @@ Having status effect with this tag prevents sprinting and causes damage on jumpi
 {
   "values": [
     "medsystem:fracture",
-    "medsystem:wound"
+    "medsystem:wound",
+    "medsystem:injury_recovery"
   ]
 }
 ```
@@ -109,7 +113,7 @@ Getting damaged from any of these damage types has chance to cause bleeds
   ]
 }
 ```
-Getting damaged from any of these damage types has chance to cause fractures
+Getting damaged from any of these damage types has chance to cause fractures. Falls are disabled as that damage type is handled and calculated separately.
 
 ### `medsystem:is_generic`
 ```json
@@ -133,3 +137,14 @@ Forces usage of generic damage calculator where incoming damage is split evenly 
 }
 ```
 Used to correctly target movement restricted limbs when taking damage from movement with fractures for example
+
+## Entity Types - `data/medsystem/tags/entity_type/`
+### medsystem:no_limb_hit_approximation
+```json
+{
+  "values": [
+    "minecraft:player"
+  ]
+}
+```
+Enforces strict hit detection for specified entities. Meaning that missing the modular hitbox will not cause any damage at all instead of approximating the nearest hitbox for damage
