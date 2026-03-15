@@ -20,5 +20,4 @@
 
 # Additional addon/modpack development resources
 - [Tags](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Common-tags)
-- Enum overview
-- Events
+- [Events](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Events)
