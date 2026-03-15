@@ -6,7 +6,7 @@ Lost limbs cannot be healed via standart first aid kits and also won't regenerat
 
 You can check your health via the Character screen menu - press `O`.
 
-Each limb shows its current health, whether it is vital or not (hardcore style hearts mean that losing the limb will kill you) and current status effects for the limb
+Each limb shows its current health, whether it is vital or not (hardcore style hearts mean that losing the limb will kill you) and current [status effects](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Status-effects) for the limb
 
 
 ## Pain
@@ -18,7 +18,7 @@ Concussion happens when you take larger damage to head or stand near any explosi
 ## Healing
 Since you can be injured in several ways, there are several healing items which can be summed into these categories:
 - Injectors/Stims - Allow quick fix of usually single injury but came with strong side effects. For example morphine, regenerative injectors, ...
-- Support meds - For removal of certain status effects such as bleeds, fractures... For example bandages, splints
+- Support meds - For removal of certain [status effects](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Status-effects) such as bleeds, fractures... For example bandages, splints
 - First aid kits - For health recovery or reviving downed friends - first aid kits
 - Surgery kits - For recovering disabled limbs - emergency surgery kit
 - Blood transfusion kits - For blood manipulation, tied to Entity blood system - blood bag for example
