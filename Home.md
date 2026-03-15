@@ -10,6 +10,9 @@ This is our latest and probably the largest project we plan to do. We aim to int
 We plan to have official server once vehicles and weapons are in usable state with open world map with Grayzone Warfare like gameplay - factions, story quests, POI capture system, base building, trading and so on.
 
 ## Modules
+### [Configuration](https://www.curseforge.com/minecraft/mc-mods/configuration)
+Originally implemented due to lack of Forge config GUI but then later transformed to multiplatform library used across Neoforge/Fabric/Forge mod loaders and became integral part of all our mods.
+
 ### [TarkovCraft: Core](https://www.curseforge.com/minecraft/mc-mods/tarkovcraft-core)
 Core module/library with shared functionalities such as skill/attribute system to be used by other modules
 
@@ -21,6 +24,9 @@ Complex weapon based mod focused on weapon modding, realistic armor system and m
 
 ### *Planned* Vehicles (project name to be decided later)
 Realistic vehicles with focus on customization and damage system - so similar to medical system, but for vehicles. Will include civilian vehicles for transport, armored vehicles (IFVs, tanks), boats, helicopters and possibly even planes.
+
+### *Planned* Questing
+Questing library allowing us to define various quests, such as storyline quests, random quests, daily quests and so on
 
 ### *Planned* TarkovCraft
 And the final part supposed to bring all mods above together with custom server content, items and official servers
