@@ -15,6 +15,8 @@
 - Datapacks
   - [Adding modular hitboxes to new entity](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Modular-entity-limbs)
   - Adding status effect events
+  - Blood system configuration
+  - Blood system for custom entity
 
 # Additional addon/modpack development resources
 - [Tags](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Common-tags)
