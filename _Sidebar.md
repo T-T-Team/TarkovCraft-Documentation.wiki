@@ -3,7 +3,7 @@
 # Core
 - Weight system
 - Skill system
-- Datapacks
+- **Datapack development resources**
   - [Add item weight](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Add-item-weight)
   - Skills
 
@@ -12,7 +12,7 @@
   - Status effects
 - Blood system
 - Unconscious state
-- Datapacks
+- **Datapack development resources**
   - [Adding modular hitboxes to new entity](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Modular-entity-limbs)
   - Adding status effect events
   - Blood system configuration
