@@ -2,7 +2,7 @@
 
 # Core
 - [Weight system](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Weight-system)
-- Skill system
+- [Skill system](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Skill-system)
 - **Datapack development resources**
   - [Add item weight](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Add-item-weight)
   - Skills
