@@ -19,7 +19,7 @@ Core module/library with shared functionalities such as skill/attribute system t
 ### [Medical System](https://www.curseforge.com/minecraft/mc-mods/med-system)
 Introduces modular health system with split health pools per limb, complex blood system, downed states and more.
 
-### *Planned* Modern Warfare
+### *In development* Modern Warfare
 Complex weapon based mod focused on weapon modding, realistic armor system and more
 
 ### *Planned* Vehicles (project name to be decided later)
@@ -28,5 +28,5 @@ Realistic vehicles with focus on customization and damage system - so similar to
 ### *Planned* Questing
 Questing library allowing us to define various quests, such as storyline quests, random quests, daily quests and so on
 
-### *Planned* TarkovCraft
+### *In development* TarkovCraft
 And the final part supposed to bring all mods above together with custom server content, items and official servers
