@@ -8,7 +8,7 @@
   - Skills
 
 # Medical system
-- Health system
+- [Health system](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Health-system)
   - Status effects
 - Blood system
 - Unconscious state
