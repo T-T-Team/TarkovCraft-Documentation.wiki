@@ -10,8 +10,8 @@
 # Medical system
 - [Health system](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Health-system)
   - [Status effects](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Status-effects)
-- Blood system
-- Unconscious state
+- [Blood system](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Blood-system)
+- Unconscious/downed state
 - **Datapack development resources**
   - [Adding modular hitboxes to new entity](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Modular-entity-limbs)
   - Adding status effect events
