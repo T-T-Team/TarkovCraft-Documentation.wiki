@@ -21,3 +21,4 @@
 # Additional addon/modpack development resources
 - [Tags](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Common-tags)
 - [Events](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Events)
+- [Enums](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Enums)
