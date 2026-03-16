@@ -13,20 +13,26 @@ Since full schema is complicated, it will be broken down into several smaller bl
   limb_configuration: LimbConfiguration, // mandatory
 
   // state definitions allow you to configure different hitbox positioning/scaling based on entity attributes - for example baby mobs, crouching...
-  custom_state_definitions: map(stateName, EntityStateMatcher), // optional, map of named state to matcher - name can be "crouched" for example
+  custom_state_definitions: map( // optional, map of named state to matcher - name can be "crouched" for example
+    string(), // entity state name, e.g. "crouching"
+    EntityStateMatcher
+  ),
 
   // configuration of all hitboxes for each state defined above and for each limb
   hitbox_configuration: HitboxContainer, // mandatory, each limb must have defined "default" hitbox transforms
 
   // GUI configuration for HUD and screen positioning of all limbs
-  display_configuration: map(limbCode, DisplayData), // mandatory, each limb from "limb_configuration" must have defined display
+  display_configuration: map( // mandatory, each limb from "limb_configuration" must have defined display
+    string(), // limb code from limb_configuration, e.g. "head"
+    DisplayData
+  ), 
 
   // Configuration for blood decal colors
   blood_decals: BloodDecalSettings // optional
 }
 ```
 
-## Limb configuration
+## LimbConfiguration
 ```js
 {
   // Which limb is treated as root, usually head
@@ -34,31 +40,47 @@ Since full schema is complicated, it will be broken down into several smaller bl
 
   // map containing all entity limbs
   // mandatory
-  limbs: map(string(), object({
+  limbs: map(
+    string(), // limb code, e.g. "head"
+    limbDefinition({
+      // limb type, see Enums table for valid values
+      type: enum("LIMB_TYPE"), // mandatory
 
-    // limb type, see Enums table for valid values
-    type: enum("LIMB_TYPE"), // mandatory
+      // whether losing this limb will cause death
+      vital: boolean(), // optional, defaults to false
 
-    // whether losing this limb will cause death
-    vital: boolean(), // optional, defaults to false
+      // health pool for limb - 1 heart = 2
+      base_health: positive_float(), // mandatory
 
-    // health pool for limb - 1 heart = 2
-    base_health: positive_float(), // mandatory
+      // additional damage configuration attributes, optional
+      damage_configuration: damage_configuration({
 
-    // additional damage configuration attributes, optional
-    damage_configuration: damage_configuration({
+        // Scale for incoming damage, setting to 0.5 will mean you will receive only 50% of the damage
+        scale: float(), // optional, defaults to 1
 
-      // Scale for incoming damage, setting to 0.5 will mean you will receive only 50% of the damage
-      scale: float(), // optional, defaults to 1
+        // Scaling for transferring damage to other limbs when this limb is already disabled
+        // combines with "scale" attribute on the target limb
+        transfer_scale: float(), // optional, defaults to 1
 
-      // Scaling for transferring damage to other limbs when this limb is already disabled
-      // combines with "scale" attribute on the target limb
-      transfer_scale: float(), // optional, defaults to 1
-
-      // tag ID for blocking application of specific status effects on this limb
-      // you can for example use tag "medsystem:is_fracture" for excluding fractures on limbs as stomach etc
-      excluded_status_effects: tag("STATUS_EFFECT") // optional
+        // tag ID for blocking application of specific status effects on this limb
+        // you can for example use tag "medsystem:is_fracture" for excluding fractures on limbs as stomach etc
+        excluded_status_effects: tag("STATUS_EFFECT") // optional
+      })
     })
-  }))
+  )
+}
+```
+
+## BloodDecalSettings
+```js
+{
+  // all possible RGB color codes (#RRGGBB) to be used for decals. Picked randomly from the list
+  colors: array(rgbColorCode), // mandatory
+
+  // In case you have defined health file for multiple entities at once, you can override specific entities
+  entity_overrides: map(
+    entityId, // ID of entity, like "minecraft:skeleton"
+    array(rgbColorCode) // list of possible RGB color codes for the entity
+  )
 }
 ```
