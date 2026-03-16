@@ -79,7 +79,7 @@ map(
     // actual hitbox definition - position + size
     aabb: aabb({ // mandatory
       // relative hitbox position, list of exactly 3 integers (x, y, z)
-      pos: array(integer(), 3) // mandatory
+      pos: array(integer(), 3), // mandatory
       // hitbox size (radius), list of exactly 2 integers (width, height)
       size: array(integer(), 2) // mandatory
     })
