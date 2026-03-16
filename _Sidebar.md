@@ -20,7 +20,7 @@
   - Blood system configuration
   - Blood system for custom entity
   - **Registry schemas**
-    - EntityStateMatcher
+    - [EntityStateMatcher](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/EntityStateMatcher)
 
 # Additional addon/modpack development resources
 - [Tags](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Common-tags)
