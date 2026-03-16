@@ -6,6 +6,8 @@
 - **Datapack development resources**
   - [Add item weight](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Add-item-weight)
   - Skills
+  - **Registry schemas**
+    - NumberProvider
 
 # Medical system
 - [Health system](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Health-system)
@@ -17,6 +19,8 @@
   - Adding status effect events
   - Blood system configuration
   - Blood system for custom entity
+  - **Registry schemas**
+    - EntityStateMatcher
 
 # Additional addon/modpack development resources
 - [Tags](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Common-tags)
