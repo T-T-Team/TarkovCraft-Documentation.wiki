@@ -2,6 +2,9 @@ All entity hitbox definitions are being loaded from data directory: `/data/<name
 
 You can check already prepared hitbox definitions as example - [data directory](https://github.com/T-T-Team/TarkovCraft-HealthSystem/tree/development/src/main/resources/data/medsystem/tarkovcraft/health)
 
+# Tips
+After changing entity hitbox you can always run `/reload` command which will reload your datapacks and use F3+B combination to visualize hitboxes - it should update immediately, however it is VISUAL ONLY - if you want to test health, spawn new entity after the reload!
+
 # Schema
 Since full schema is complicated, it will be broken down into several smaller blocks to help you understand the schema
 ```js
@@ -104,5 +107,112 @@ map(
     entityId, // ID of entity, like "minecraft:skeleton"
     array(rgbColorCode) // list of possible RGB color codes for the entity
   )
+}
+```
+
+# Example - Husk - with some explanatory comments
+```json5
+{
+  // file is applied only for Husk entity
+  "targets": "minecraft:husk",
+
+  // defining 3 custom limbs - head, body, legs - with head being the root limb
+  // total entity health will be 38HP - 19 hearts
+  // losing head or body will kill the entity as these limbs are defined as vital
+  "limb_configuration": {
+    "root_limb": "head",
+    "limbs": {
+      "head": {
+        "type": "head",
+        "vital": true,
+        "base_health": 8.0,
+        "damage_configuration": {
+          "scale": 0.75 // head will receive only 75% of incoming damage
+        }
+      },
+      "body": {
+        "type": "torso",
+        "vital": true,
+        "base_health": 20.0
+      },
+      "legs": {
+        "type": "leg",
+        "base_health": 10.0,
+        "damage_configuration": {
+          "transfer_scale": 0.7 // only 70% damage is transferred to other limbs when legs are disabled - transferred into torso body and head
+        }
+      }
+    }
+  },
+  // define custom entity states, in this case we have "default" and "baby" hitbox variants
+  "custom_state_definitions": {
+    "baby": {
+      "type": "medsystem:is_baby"
+    }
+  },
+  // define hitboxes for each limb and state
+  "hitbox_container": {
+    "head": {
+      "default": {
+        "aabb": {
+          "pos": [ 0.0, 1.85, 0.0 ],
+          "size": [ 0.275, 0.275 ]
+        }
+      },
+      "baby": {
+        "aabb": {
+          "pos": [ 0.0, 1.0, 0.0 ],
+          "size": [ 0.2, 0.2 ]
+        }
+      }
+    },
+    "body": {
+      "default": {
+        "aabb": {
+          "pos": [ 0.0, 1.2, 0.0 ],
+          "size": [ 0.25, 0.4 ]
+        }
+      },
+      "baby": {
+        "aabb": {
+          "pos": [ 0.0, 0.55, 0.0 ],
+          "size": [ 0.16, 0.25 ]
+        }
+      }
+    },
+    "legs": {
+      "default": {
+        "aabb": {
+          "pos": [ 0.0, 0.4, 0.0 ],
+          "size": [ 0.25, 0.4 ]
+        }
+      },
+      "baby": {
+        "aabb": {
+          "pos": [ 0.0, 0.15, 0.0 ],
+          "size": [ 0.1625, 0.15 ]
+        }
+      }
+    }
+  },
+  // define how the limbs are displayed on HUD or in various health screens
+  "display_configuration": {
+    "head": {
+      "pos": [ 0, -48 ],
+      "size": [ 24, 24 ]
+    },
+    "body": {
+      "pos": [ 0, -24 ],
+      "size": [ 18, 28 ]
+    },
+    "legs": {
+      "pos": [ 0, 4 ],
+      "size": [ 18, 22 ]
+    }
+  },
+  "blood_decals": {
+    // husks have greenish blood color
+    "colors": "#00722F"
+  }
 }
 ```
