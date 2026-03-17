@@ -111,6 +111,9 @@ map(
 ```
 
 # Example - Husk - with some explanatory comments
+<details>
+<summary>Click here to see example file</summary>
+
 ```json5
 {
   // file is applied only for Husk entity
@@ -216,3 +219,5 @@ map(
   }
 }
 ```
+
+</details>
