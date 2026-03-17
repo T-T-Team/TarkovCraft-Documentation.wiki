@@ -33,6 +33,9 @@ Blood configuration file is used for definition of available blood types and the
 ```
 
 ## Example - common blood types
+<details>
+<summary>Click here to see example file</summary>
+
 ```json5
 {
   // collection of all available blood types
@@ -129,3 +132,5 @@ Blood configuration file is used for definition of available blood types and the
   }
 }
 ```
+
+</details>
