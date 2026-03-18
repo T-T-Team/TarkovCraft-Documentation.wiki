@@ -7,7 +7,7 @@
   - [Add item weight](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Add-item-weight)
   - Skills
   - **Registry schemas**
-    - NumberProvider
+    - [NumberProvider](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/NumberProvider)
 
 # Medical system
 - [Health system](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Health-system)
