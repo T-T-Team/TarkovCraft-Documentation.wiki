@@ -56,6 +56,24 @@ These files need to be in: `/data/<namespace>/tarkovcraft/blood_system/entity/` 
     unconscious_dimensions: array(float(), 2) // optional, defaults to [1.0, 1.0]
   }),
 
+  // shock attributes for entering pain shock unconscious mode based on damage and effects received
+  shock_attributes: shockAttributes({ // optional
+    // multiplier for all shock values received
+    reception_multiplier: float(), // optional, defaults to 1.0
+
+    // how much shock amount is recovered on each tick
+    recovery_rate: float(), // optional, defaults to 0.0005
+
+    // how much shock amount is recovered on each tick while already unconscious due to pain shock
+    in_shock_recovery_multiplier: float(), // optional, defaults to 0.1
+
+    // how much shock must be accumulated to enter pain shock unconscious mode
+    unconscious_threshold: float(), // optional, defaults to 0.75
+
+    // at what shock value you must be in order to recover from pain shock
+    unconscious_wake_up_threshold: float() // optional, defaults to 0.15
+  }),
+
   // additional effects which should be applied based on entity blood level
   effect_list: array(bloodEffect({ // optional
     volume_range: numberRange({
@@ -65,7 +83,7 @@ These files need to be in: `/data/<namespace>/tarkovcraft/blood_system/entity/` 
     }),
     // list of effects applied when entity blood level is within the specified range
     effects: array(registry(BloodLevelEffect))
-  })) 
+  }))
 }
 ```
 
@@ -112,6 +130,13 @@ These files need to be in: `/data/<namespace>/tarkovcraft/blood_system/entity/` 
     "downed_on_death": true,
     // override renderer with custom unconscious pose
     "custom_pose": true
+  },
+  "shock_attributes": {
+    "reception_multiplier": 1.0,
+    "recovery_rate": 0.0025,
+    "in_shock_recovery_multiplier": 0.35,
+    "unconscious_threshold": 0.75,
+    "unconscious_wake_up_threshold": 0.15
   },
   // list of debuffs applied based on blood volume
   "effect_list": [
