@@ -21,8 +21,6 @@ There are several events which can be used by other mods to implement integratio
 | Medical | StatusEffectEvent.Remove                           | NeoForge | Common | No          | Triggered when status effect is being removed from entity                                                                                            |
 | Medical | BloodSystemEvent.UnconsciousStart                  | NeoForge | Common | No          | Triggered when entity enters unconscious state                                                                                                       |
 | Medical | BloodSystemEvent.UnconsciousEnd                    | NeoForge | Common | No          | Triggered when entity exits unconscious state                                                                                                        |
-| Medical | BloodSystemEvent.EntityRescueAttempt               | NeoForge | Common | Custom      | Triggered when entity attempts to rescue downed entity                                                                                               |
-| Medical | BloodSystemEvent.EntityRescued                     | NeoForge | Common | No          | Triggered once entity rescued other downed entity                                                                                                    |
 | Medical | RegisterHealthScreenLabelsEvent                    | NeoForge | Client | No          | Allows you to register custom labels into Health tab in Character menu screen - visible in bottom left corner                                        |
 
 _Custom cancellable means that there is custom event logic which can be essentially used to cancel the event_
