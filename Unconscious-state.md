@@ -12,4 +12,4 @@ You are able to wake up on your own from recoverable unconsciousness by just wai
 You won't be able to wake up on your own and you need to be saved by other players. This happens due to critical injuries such as losing massive amounts of blood - in this case your friends need to stop the bleeding and perform blood transfusion to recover part of your [blood pool](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Blood-system). You can skip waiting for saving by pressing X keybind which will kill you.
 
 ## Downed state
-Downed state is special kind of unrecoverable unconscious state - instead of dying you become knocked out and your friends can save you by applying [first aid kit](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Health-system#saving-others). In this state mobs should not attack you
+Downed state is special kind of unrecoverable unconscious state - instead of dying you become knocked out and your friends [can save you](https://github.com/T-T-Team/TarkovCraft-Documentation/wiki/Health-system#saving-others). In this state mobs should not attack you
